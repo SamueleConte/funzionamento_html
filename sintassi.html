@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Samuele Conte">
+    <meta name="description" content="Il sito descrive il Funzionamento di una pagina html">
+
+    <title>Linguaggio HTML - sintassi</title>
+
+    <link rel="shortcut icon" href="immagini/html-logo.png" type="image/x-icon">
+</head>
+
+<body>
+
+    <ul>
+        <li><a href="index.html">Homepage</a></li>
+        <li><a href="sintassi.html">Sintassi</a></li>
+        <li><a href="#struttura_albero">Struttura ad albero annidato</a></li>
+    </ul>
+
+    <hr>
+
+    <h1>La sintassi</h1>
+    <p>Il componente principale della sintassi di questo linguaggio è l'elemento, 
+        inteso come struttura di base a cui è delegata la funzione di formattare i dati o indicare al browser delle informazioni.
+        Ogni elemento è racchiuso all'interno di marcature dette tag, costituite da una sequenza di caratteri racchiusa tra due parentesi angolari o uncinate
+        (<code>&lt;&gt;</code>), cioè i segni minore e maggiore (Es.: <code>&lt;br/&gt;</code>) il tag di questo esempio serve per indicare un ritorno a capo).</p>
+
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Struttura_html.svg/705px-Struttura_html.svg.png"
+        alt="struttura di un file HTML" height="400" width="300">
+    
+    <p>Per dichiarare un documento che utilizzerà lo standard HTML5 si utilizza il tag <code>&lt;!DOCTYPE html&gt;</code>.</p>
+
+    <p>Dopo la dichiarazione del tipo di documento, il documento HTML presenta una <u>struttura ad albero annidato</u>, 
+        composta da sezioni delimitate da tag opportuni che al loro interno contengono a loro volta sottosezioni più piccole, sempre delimitate da tag.</p>
+    <p>La struttura più esterna è quella che delimita l'intero documento ed è compresa tra i tag <code>&lt;html&gt</code>; e <code>&lt;/html&gt;</code></p>
+    
+    <ul type="square">
+        <li><strong>la sezione di intestazione o header</strong>, 
+            delimitata tra i tag <code>&lt;head&gt;</code> e <code>&lt;/head&gt;</code>, che contiene informazioni di controllo normalmente non visualizzate dal browser, 
+            con l'eccezione di alcuni elementi.</li>
+        <li><strong>la sezione del corpo o body</strong>, delimitata tra i tag <code>&lt;body&gt;</code> e <code>&lt;/body&gt;</code>, 
+            che contiene la parte informativa vera e propria, ossia il testo, le immagini e i collegamenti che costituiscono la parte visualizzata dal browser.</li>
+    </ul>
+
+    <hr>
+
+    <h3 id="struttura_albero">Struttura base di un codice HTML</h3>
+        <pre>
+            &lt;!DOCTYPE html&gt;
+            &lt;html lang="en"&gt;
+
+            &lt;head&gt;
+                &lt;meta charset="UTF-8"&gt;
+                &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+                &lt;title&gt;Document&lt;/title&gt;
+            &lt;/head&gt;
+
+            &lt;body&gt;
+        
+            &lt;/body&gt;
+
+            &lt;/html&gt;
+        </pre>
+
+</body>
+
+</html>
